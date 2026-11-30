@@ -3,6 +3,7 @@
 ## 2026-11-26
 
 - Updated the Pages demo's Next.js dependency to address published security advisories. ([#10](https://github.com/rodneyg/AI-Research-1/pull/10))
+- Added current screenshots of the hosted quiz to the README. ([#12](https://github.com/rodneyg/AI-Research-1/pull/12))
 
 ## 2026-11-23
 
