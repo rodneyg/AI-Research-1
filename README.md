@@ -89,7 +89,7 @@ AI should be allowed to say:
 
 ## Quiz source and static build
 
-The quiz source in `demo/` was recovered from the original Vercel deployment snapshot. The Pages workflow uses Node.js 24 and pnpm 10.11.0. With those installed, run these commands from the repository root.
+The quiz source in `demo/` was recovered from the original Vercel deployment snapshot. The Pages workflow uses Node.js 24 and pnpm 10.11.0 to install dependencies. The workflow runs the build through npm and type-checks with pnpm. With Node.js 24 and pnpm available, run these commands from the repository root.
 
 ```sh
 cd demo &&
