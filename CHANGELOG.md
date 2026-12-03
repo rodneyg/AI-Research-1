@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02
+
+- Corrected the README's GitHub Pages workflow commands to match the checked-in deployment workflow. ([#16](https://github.com/rodneyg/AI-Research-1/pull/16))
+
 ## 2026-11-26
 
 - Updated the Pages demo's Next.js dependency to address published security advisories. ([#10](https://github.com/rodneyg/AI-Research-1/pull/10))
