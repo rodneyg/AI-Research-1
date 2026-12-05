@@ -117,3 +117,15 @@ See the [changelog](CHANGELOG.md) for changes included in this repository.
 - [RovoDev Code Reviewer at Atlassian](https://arxiv.org/html/2601.01129v2)
 - [Reducing False Positives in Static Bug Detection with LLMs](https://arxiv.org/html/2601.18844v1)
 - [Human-AI Synergy in Agentic Code Review](https://arxiv.org/html/2603.15911v1)
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
